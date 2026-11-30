@@ -1,143 +1,154 @@
-﻿<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Real Estate Concierge in Columbia &amp; the Midlands, SC | Canterbury Concierge Service</title>
-<meta name="description" content="Canterbury Concierge Service coordinates vetted local vendors, inspections, cleaning and moving logistics for home buyers and sellers in the greater Columbia, SC Midlands area. Book a free 30-minute consultation.">
+<meta name="description" content="Canterbury Concierge Service coordinates inspections, cleaning and moving logistics for home buyers and sellers in the greater Columbia, SC Midlands area. Flat $500 packages. Book a free 30-minute consultation.">
 <link rel="canonical" href="https://terrancerandolph.github.io/concierge-service/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Real Estate Concierge in Columbia &amp; the Midlands, SC">
-<meta property="og:description" content="One point of contact for buyers and sellers: vetted vendors, organized scheduling, flat-rate pricing.">
+<meta property="og:description" content="One point of contact for buyers and sellers: inspections, cleaning and moving logistics. Flat $500, no hidden fees.">
 <meta property="og:image" content="https://terrancerandolph.github.io/concierge-service/assets/logo.jpg">
-<link rel="icon" href="assets/logo.jpg">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/mascot.jpg">
 <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"ProfessionalService",
-  "name":"Canterbury Concierge Service",
-  "description":"Real estate concierge and vendor coordination for home buyers and sellers.",
-  "url":"https://terrancerandolph.github.io/concierge-service/",
-  "image":"https://terrancerandolph.github.io/concierge-service/assets/logo.jpg",
-  "email":"support@canterbury-research.com",
-  "areaServed":{"@type":"AdministrativeArea","name":"Greater Columbia and the Midlands, South Carolina"},
-  "openingHoursSpecification":[
-    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"20:00"},
-    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"19:00"}
-  ]
-}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Canterbury Concierge Service","description":"Real estate concierge and vendor coordination for home buyers and sellers.","url":"https://terrancerandolph.github.io/concierge-service/","image":"https://terrancerandolph.github.io/concierge-service/assets/logo.jpg","email":"support@canterbury-research.com","areaServed":{"@type":"AdministrativeArea","name":"Greater Columbia and the Midlands, South Carolina"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"19:00"}]}
 </script>
-</head>
-<body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="#top">Canterbury Concierge Service</a>
-    <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#fees">Fees</a><a href="#faq">FAQ</a><a class="btn" href="#book">Book a call</a></nav>
+<style>
+:root{--navy:#1b2a4e;--red:#a3203b;--gold:#d4a72c;--ink:#1b2a4e;--muted:#5d677d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f6f3ee;overflow-x:hidden}
+/* animated gradient blobs */
+.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.blobs i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;animation:float 18s ease-in-out infinite}
+.blobs i:nth-child(1){width:480px;height:480px;background:#f2b8c2;top:-120px;left:-100px}
+.blobs i:nth-child(2){width:520px;height:520px;background:#bcc7ee;top:30%;right:-160px;animation-delay:-6s}
+.blobs i:nth-child(3){width:380px;height:380px;background:#f6e3a8;bottom:-100px;left:25%;animation-delay:-12s}
+@keyframes float{50%{transform:translate(50px,-40px) scale(1.12)}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:12px;z-index:10;margin:12px auto 0;max-width:1040px;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.6);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);box-shadow:0 8px 30px rgba(27,42,78,.08)}
+.brand{font:700 1.05rem Georgia,serif;color:var(--navy);text-decoration:none}
+nav a{margin-left:18px;color:var(--navy);text-decoration:none;font-size:15px}
+/* modern button: gradient shift + shine sweep + press */
+.btn{position:relative;display:inline-block;padding:14px 28px;border-radius:999px;color:#fff;text-decoration:none;font-weight:600;overflow:hidden;background:linear-gradient(120deg,#a3203b,#d1455f,#a3203b);background-size:200% 100%;transition:background-position .5s,transform .2s,box-shadow .3s;box-shadow:0 10px 24px rgba(163,32,59,.3)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 14px 30px rgba(163,32,59,.4)}
+.btn:hover::after{left:130%}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.55);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy);margin-left:10px}
+.btn.ghost::after{display:none}
+.hero{position:relative;padding:90px 0 70px;min-height:520px;display:flex;align-items:center}
+.hero-text{max-width:600px;position:relative;z-index:1}
+.mascot{position:absolute;right:0;top:50%;width:min(400px,38%);aspect-ratio:300/315;mix-blend-mode:multiply;animation:bobE 6s ease-in-out infinite;will-change:transform}
+.mascot img{position:absolute;display:block;pointer-events:none;user-select:none}
+.m-base{inset:0;width:100%;height:100%}
+.m-key{left:77.3%;top:44.4%;width:22.7%;height:31.8%;mix-blend-mode:multiply;transform-origin:12% 88%;animation:wave 4.5s ease-in-out infinite}
+.mascot:hover .m-key{animation-duration:1.2s}
+@keyframes wave{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(-16deg)}70%{transform:rotate(12deg)}78%{transform:rotate(-12deg)}86%{transform:rotate(7deg)}93%{transform:rotate(0)}}
+.spark{position:absolute;left:90%;top:42%;width:18px;height:18px;background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:twinkle 4.5s ease-in-out infinite;mix-blend-mode:normal}
+@keyframes twinkle{0%,58%,100%{opacity:0;transform:scale(.2) rotate(0)}68%{opacity:1;transform:scale(1.2) rotate(45deg)}80%{opacity:0;transform:scale(.4) rotate(90deg)}}
+@keyframes bobE{0%,100%{transform:translateY(-50%)}50%{transform:translateY(calc(-50% - 14px))}}
+.mini{width:34px;height:34px;object-fit:cover;border-radius:50%;mix-blend-mode:multiply;vertical-align:middle;margin-right:10px}
+.flogo{width:min(360px,80%);mix-blend-mode:multiply;display:block;margin:0 auto 14px}
+.pill{display:inline-block;padding:4px 14px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid #fff;font-size:.85rem;font-weight:600;color:#7a5a07;margin-bottom:16px}
+h1{font:700 clamp(2.2rem,5vw,3.5rem)/1.1 Georgia,serif;margin:0 0 16px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--red),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.1rem;margin:0 0 26px}
+@keyframes bobUnused{50%{transform:translateY(-12px)}}
+section{padding:60px 0}
+h2{font:700 2rem Georgia,serif;margin:0 0 24px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{position:relative;overflow:hidden;padding:28px;border-radius:24px;background:rgba(255,255,255,.62);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(27,42,78,.07);transition:transform .2s ease-out,box-shadow .35s,opacity .8s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--x,50%) var(--y,50%),rgba(212,167,44,.28),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card>*{position:relative}
+.card:hover{box-shadow:0 24px 50px rgba(27,42,78,.14)}
+/* FAQ rows: slide on hover, numbered like the "how it works" steps */
+.faq{counter-reset:q}
+.faq details{counter-increment:q;border-top:1px solid rgba(27,42,78,.2);padding:22px 0;transition:padding .35s}
+.faq details:last-child{border-bottom:1px solid rgba(27,42,78,.2)}
+.faq details:hover{padding-left:20px}
+.faq summary{display:flex;gap:22px;align-items:baseline;cursor:pointer;list-style:none;font-size:1.2rem;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"0" counter(q);font:700 1.8rem Georgia,serif;color:var(--red)}
+.faq summary::after{content:"+";margin-left:auto;font-size:1.6rem;color:var(--red);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:10px 0 0 56px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.7);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid rgba(27,42,78,.1);font-size:.95rem}
+th{background:rgba(255,255,255,.9)}
+.note{font-size:.88rem;color:var(--muted);margin-top:16px}
+.note a,footer a{color:var(--red)}
+.booking iframe{width:100%;height:680px;border:0;border-radius:16px;display:block}
+.card h3{margin:0 0 6px}.price{font:700 2.4rem Georgia,serif;color:var(--red)}
+.card ul{padding-left:18px;color:var(--muted)}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv:nth-child(2){transition-delay:.12s}.rv:nth-child(3){transition-delay:.24s}
+footer{text-align:center;padding:40px;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.hero{display:block;padding-top:40px}.mascot{position:relative;display:block;right:auto;top:auto;width:200px;margin:0 auto 10px;animation:bobM 6s ease-in-out infinite}@keyframes bobM{50%{transform:translateY(-12px)}}nav a:not(.btn){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div class="blobs"><i></i><i></i><i></i></div>
+<header><div class="bar"><a class="brand" href="#"><img class="mini" src="assets/mascot.jpg" alt="">Canterbury Concierge</a><nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#fees">Fees</a><a href="#faq">FAQ</a><a class="btn" href="#book" style="padding:8px 18px;margin-left:18px">Book a call</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+  <div class="hero-text"><span class="pill">Serving Greater Columbia &amp; the Midlands, SC</span>
+  <h1>Moving, <em>made effortless.</em></h1>
+  <p class="lead">One trusted point of contact for inspections, cleaning and moving logistics. Flat $500, no hidden fees.</p>
+  <a class="btn" href="#book">Book a free consultation</a><a class="btn ghost" href="#services">See packages</a></div>
+  <div class="mascot" id="mascot" role="img" aria-label="Strawberry mascot holding a key in front of a house outline"><img class="m-base" src="assets/mascot-base.png" alt=""><img class="m-key" src="assets/mascot-key.png" alt=""><span class="spark"></span></div>
+</div>
+<section id="services"><h2 class="rv">Two simple packages</h2>
+<div class="grid">
+    <div class="card rv"><h3>Move-Out · Sellers</h3><div class="price">$500</div><ul><li>Home inspection coordination</li><li>Cleaning services</li><li>Moving logistics</li><li>Lockbox and access management</li></ul></div>
+    <div class="card rv"><h3>Move-In · Buyers</h3><div class="price">$500</div><ul><li>Home inspection coordination</li><li>Cleaning &amp; moving logistics</li><li>Utility and lock setup</li></ul></div>
   </div>
-</header>
-
-<main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <div>
-        <span class="area">Serving Greater Columbia &amp; the Midlands, SC</span>
-        <h1>One trusted point of contact for buying or selling your home.</h1>
-        <p>We coordinate inspections, cleaning, moving logistics and vetted local trades so you don't have to chase them. Flat-rate pricing, no vendor markups.</p>
-        <a class="btn" href="#book">Book a free 30-minute consultation</a>
-        <a class="btn alt" href="#services">See services</a>
-      </div>
-      <img src="assets/logo.jpg" alt="Canterbury real estate concierge service logo: a strawberry mascot holding a key in front of a house outline">
-    </div>
-  </div>
-
-  <section id="services">
-    <div class="wrap">
-      <h2>Two simple packages</h2>
-      <p class="sub">Whether you're leaving a home or settling into one, one flat price covers the coordination.</p>
-      <div class="grid">
-        <div class="card"><span class="tag">Sellers</span><h3>Move-Out</h3><div class="price">$500</div>
-          <ul><li>Home inspection coordination</li><li>Cleaning services</li><li>Moving logistics</li><li>Trusted local vendor introductions</li><li>Lockbox and access management</li></ul></div>
-        <div class="card"><span class="tag">Buyers</span><h3>Move-In</h3><div class="price">$500</div>
-          <ul><li>Home inspection coordination</li><li>Cleaning services</li><li>Moving logistics</li><li>Utility and lock setup</li><li>Trusted local vendor introductions</li></ul></div>
-      </div>
-      <p class="note">We are an independent coordinator, not a licensed general contractor or real estate broker. We don't perform construction work or give contract or legal advice. Vendors contract directly with you.</p>
-    </div>
-  </section>
-
-  <section id="how" class="alt-bg">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <p class="sub">Four simple steps from first call to finished prep.</p>
-      <div class="grid">
-        <div class="card"><div class="num">1</div><h3>Book a call</h3><p>Pick a free 30-minute consultation. You'll get a calendar invite right away.</p></div>
-        <div class="card"><div class="num">2</div><h3>Consultation</h3><p>We review your property, timeline and goals, then choose Move-Out or Move-In.</p></div>
-        <div class="card"><div class="num">3</div><h3>Sign &amp; onboard</h3><p>You receive a welcome email and your service agreement to review and sign.</p></div>
-        <div class="card"><div class="num">4</div><h3>We coordinate</h3><p>We source vetted vendors, gather estimates and schedule the work. You approve and pay vendors directly.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="fees">
-    <div class="wrap">
-      <h2>Simple, flat-rate fees</h2>
-      <p class="sub">No hourly minimums and no markup on vendor invoices.</p>
-      <table>
-        <tr><th>Item</th><th>Rate</th></tr>
-        <tr><td>Move-Out package</td><td>$500 flat</td></tr>
-        <tr><td>Move-In package</td><td>$500 flat</td></tr>
-        <tr><td>Retainer, add-on or vendor coordination fees</td><td>None</td></tr>
-        <tr><td>Travel within Columbia/Midlands</td><td>No mileage fees</td></tr>
-        <tr><td>Vendor costs (trades, repairs, staging, materials)</td><td>Paid by you directly to the vendor</td></tr>
-      </table>
-      <p class="note">Fees are earned for coordination services and are not contingent on your home selling. Full terms are in the <a href="agreement.html">Client Service Agreement</a> and <a href="policy.html">Client &amp; Operations Policy</a>.</p>
-    </div>
-  </section>
-
-  <section id="faq" class="alt-bg">
-    <div class="wrap">
-      <h2>Frequently asked questions</h2>
-      <p class="sub">&nbsp;</p>
-      <details><summary>Where do you work?</summary><p>Greater Columbia and surrounding Midlands communities in South Carolina. Requests outside that area are quoted case by case or declined.</p></details>
-      <details><summary>Do you work with both buyers and sellers?</summary><p>Yes. Sellers get pre-listing preparation and buyers get move-in and post-closing coordination.</p></details>
-      <details><summary>Who pays the contractors?</summary><p>You do, directly. Vendors contract with you, we never mark up invoices, and any trade discount we negotiate is passed through to you in full.</p></details>
-      <details><summary>What are your hours?</summary><p>Monday to Friday 9 AM to 8 PM and Saturday 10 AM to 7 PM. Sundays are reserved for scheduled 30-minute consultations. Messages sent after hours are answered the next business day.</p></details>
-      <details><summary>How should I contact you?</summary><p>Email is the official channel for approvals, quotes and invoices: <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a>. Social media DMs and personal messaging apps are not monitored.</p></details>
-      <details><summary>What is your cancellation policy?</summary><p>Please give at least 24 hours' notice to cancel or reschedule an on-site audit, vendor walk-through or consultation. Late cancellations may incur a fee. See the <a href="policy.html">full policy</a>.</p></details>
-      <details><summary>Does the fee depend on my home selling?</summary><p>No. Fees are earned for the coordination services delivered, whether or not the property sells.</p></details>
-      <details><summary>Are you a contractor or real estate agent?</summary><p>No. We are an independent administrative coordinator. We don't perform construction, supervise trade labor, or give real estate contract or legal advice.</p></details>
-    </div>
-  </section>
-
-  <section id="book">
-    <div class="wrap">
-      <h2>Book your free consultation</h2>
-      <p class="sub">Thirty minutes, no obligation. Pick a time that works for you.</p>
-      <div class="booking" id="booking">
-        <div class="fallback">
-          <p><strong>Online booking is coming soon.</strong></p>
-          <p>In the meantime, email <a href="mailto:support@canterbury-research.com?subject=Consultation%20request">support@canterbury-research.com</a> to request a time.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <p class="note rv">We are an independent coordinator, not a licensed general contractor or real estate broker. We don't perform construction work or give contract or legal advice. Vendors contract directly with you.</p></section>
+<section id="how"><h2 class="rv">How it works</h2>
+<div class="grid">
+  <div class="card rv"><h3>1. Book</h3>Pick a free 30-minute call.</div>
+    <div class="card rv"><h3>2. Plan</h3>We choose Move-Out or Move-In together.</div>
+    <div class="card rv"><h3>3. Sign &amp; onboard</h3>You review and sign the service agreement.</div>
+    <div class="card rv"><h3>4. Relax</h3>We coordinate vetted vendors. You pay them directly.</div>
+</div></section>
+  <section id="fees"><h2 class="rv">Simple, flat-rate fees</h2>
+  <div class="rv"><table>
+  <tr><th>Item</th><th>Rate</th></tr>
+  <tr><td>Move-Out package</td><td>$500 flat</td></tr>
+  <tr><td>Move-In package</td><td>$500 flat</td></tr>
+  <tr><td>Retainer, add-on or vendor coordination fees</td><td>None</td></tr>
+  <tr><td>Travel within Columbia/Midlands</td><td>No mileage fees</td></tr>
+  <tr><td>Vendor costs (trades, repairs, materials)</td><td>Paid by you directly to the vendor</td></tr>
+  </table>
+  <p class="note">Fees are earned for coordination services and are not contingent on your home selling. Full terms: <a href="agreement.html">Client Service Agreement</a> and <a href="policy.html">Client &amp; Operations Policy</a>.</p></div></section>
+<section id="faq"><h2 class="rv">Questions</h2>
+<div class="faq rv">
+    <details><summary>Where do you work?</summary><p>Greater Columbia and surrounding Midlands communities in South Carolina. Requests outside that area are quoted case by case or declined.</p></details>
+    <details><summary>Do you work with buyers and sellers?</summary><p>Yes. Sellers use the Move-Out package and buyers use the Move-In package.</p></details>
+    <details><summary>Who pays the vendors?</summary><p>You do, directly. We never mark up vendor invoices, and any trade discount we negotiate is passed through to you.</p></details>
+    <details><summary>What are your hours?</summary><p>Mon–Fri 9 AM–8 PM, Sat 10 AM–7 PM. Sundays are for scheduled 30-minute consultations. After-hours messages are answered the next business day.</p></details>
+  <details><summary>Are there extra fees?</summary><p>No retainer, add-on or vendor coordination fees. Each package is a flat $500.</p></details>
+    <details><summary>What is your cancellation policy?</summary><p>Please give at least 24 hours' notice to cancel or reschedule. See the <a href="policy.html">full policy</a>.</p></details>
+    <details><summary>How do I contact you?</summary><p>Email <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a>. It's our official channel for approvals and quotes.</p></details>
+    <details><summary>Are you a contractor or real estate agent?</summary><p>No. We're an independent administrative coordinator and don't perform construction or give contract or legal advice.</p></details>
+</div></section>
+  <section id="book"><h2 class="rv">Book your free consultation</h2>
+  <div class="card rv" id="booking" style="text-align:center"><h3>Online booking is coming soon</h3><p>In the meantime, email us to request a time.</p><a class="btn" href="mailto:support@canterbury-research.com?subject=Consultation%20request">Email us</a></div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <p><a href="policy.html">Client &amp; Operations Policy</a> | <a href="agreement.html">Client Service Agreement</a> | <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a></p>
-    <p>Serving Greater Columbia &amp; the Midlands, SC. &copy; <span id="yr"></span> Canterbury Concierge Service.</p>
-  </div>
-</footer>
-
+  <footer><img class="flogo" src="assets/logo-cropped.jpg" alt="Canterbury real estate concierge service logo"><p><a href="policy.html">Client &amp; Operations Policy</a> | <a href="agreement.html">Client Service Agreement</a> | <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a></p>Serving Greater Columbia &amp; the Midlands, SC. &copy; <span id="yr"></span> Canterbury Concierge Service</footer>
 <script>
-// Paste your Google Calendar appointment schedule URL here.
-const BOOKING_URL = "";
-if (BOOKING_URL) {
-  document.getElementById("booking").innerHTML =
-    '<iframe src="' + BOOKING_URL + '" title="Book a consultation" loading="lazy"></iframe>';
-}
-document.getElementById("yr").textContent = new Date().getFullYear();
-</script>
-</body>
-</html>
+  // Paste your Google Calendar appointment schedule URL here.
+  const BOOKING_URL = "";
+  if (BOOKING_URL) {
+    document.getElementById("booking").outerHTML =
+      '<div class="booking"><iframe src="' + BOOKING_URL + '" title="Book a consultation" loading="lazy"></iframe></div>';
+  }
+  document.getElementById("yr").textContent = new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+    c.style.setProperty('--x',x+'px');c.style.setProperty('--y',y+'px');
+    c.style.transform=`perspective(700px) rotateX(${(y/r.height-.5)*-6}deg) rotateY(${(x/r.width-.5)*6}deg) translateY(-4px)`});
+  c.addEventListener('mouseleave',()=>c.style.transform='')});
+</script></body></html>
