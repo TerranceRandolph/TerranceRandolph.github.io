@@ -138,10 +138,10 @@ footer{text-align:center;padding:40px;color:var(--muted);font-size:.9rem}
   <footer><img class="flogo" src="assets/logo-cropped.jpg" alt="Canterbury real estate concierge service logo"><p><a href="policy.html">Client &amp; Operations Policy</a> | <a href="agreement.html">Client Service Agreement</a> | <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a></p>Serving Greater Columbia &amp; the Midlands, SC. &copy; <span id="yr"></span> Canterbury Concierge Service</footer>
 <script>
   // Paste your Google Calendar appointment schedule URL here.
-  const BOOKING_URL = "";
+  const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2pir4y4CNkfajqdfjCyZvb88jnF_hYXl61rcUMeoSck4UDWCt-tn9hHLQosYzWFh8GfCYHC99R?gv=true";
   if (BOOKING_URL) {
     document.getElementById("booking").outerHTML =
-      '<div class="booking"><iframe src="' + BOOKING_URL + '" title="Book a consultation" loading="lazy"></iframe></div>';
+      '<div class="booking"><iframe src="' + BOOKING_URL + '" title="Book a consultation" loading="lazy"></iframe><p class="note" style="text-align:center">Trouble loading? <a href="https://calendar.app.google/xHGxbzH4m5ELggKU9" target="_blank" rel="noopener">Open the booking page</a> or email <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a>.</p></div>';
   }
   document.getElementById("yr").textContent = new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
