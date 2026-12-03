@@ -77,7 +77,11 @@ th,td{text-align:left;padding:12px 16px;border-bottom:1px solid rgba(27,42,78,.1
 th{background:rgba(255,255,255,.9)}
 .note{font-size:.88rem;color:var(--muted);margin-top:16px}
 .note a,footer a{color:var(--red)}
-.booking iframe{width:100%;height:680px;border:0;border-radius:16px;display:block}
+.bk-modal{position:fixed;inset:0;background:rgba(20,25,40,.65);display:none;align-items:center;justify-content:center;z-index:100}
+.bk-modal.open{display:flex}
+.bk-box{background:#fff;border-radius:16px;width:min(760px,94vw);height:min(720px,90vh);position:relative;overflow:hidden}
+.bk-box iframe{width:100%;height:100%;border:0;display:block}
+.bk-x{position:absolute;top:8px;right:12px;z-index:2;font-size:28px;line-height:1;background:none;border:0;cursor:pointer}
 .card h3{margin:0 0 6px}.price{font:700 2.4rem Georgia,serif;color:var(--red)}
 .card ul{padding-left:18px;color:var(--muted)}
 /* scroll reveal */
@@ -133,16 +137,22 @@ footer{text-align:center;padding:40px;color:var(--muted);font-size:.9rem}
     <details><summary>Are you a contractor or real estate agent?</summary><p>No. We're an independent administrative coordinator and don't perform construction or give contract or legal advice.</p></details>
 </div></section>
   <section id="book"><h2 class="rv">Book your free consultation</h2>
-  <div class="card rv" id="booking" style="text-align:center"><h3>Online booking is coming soon</h3><p>In the meantime, email us to request a time.</p><a class="btn" href="mailto:support@canterbury-research.com?subject=Consultation%20request">Email us</a></div></section>
+  <div class="card rv" id="booking" style="text-align:center"><h3>Pick a time that works for you</h3><p>A free 30-minute consultation.</p><button class="btn" type="button" id="bk-open" style="border:0;cursor:pointer">Book a free consultation</button><p class="note">Prefer email? <a href="mailto:support@canterbury-research.com?subject=Consultation%20request">support@canterbury-research.com</a></p></div></section>
+  <div class="bk-modal" id="bk-modal" role="dialog" aria-modal="true" aria-label="Book a consultation"><div class="bk-box"><button class="bk-x" type="button" id="bk-close" aria-label="Close">&times;</button><div id="bk-frame" style="width:100%;height:100%"></div></div></div>
 </main>
   <footer><img class="flogo" src="assets/logo-cropped.jpg" alt="Canterbury real estate concierge service logo"><p><a href="policy.html">Client &amp; Operations Policy</a> | <a href="agreement.html">Client Service Agreement</a> | <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a></p>Serving Greater Columbia &amp; the Midlands, SC. &copy; <span id="yr"></span> Canterbury Concierge Service</footer>
 <script>
   // Paste your Google Calendar appointment schedule URL here.
   const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2pir4y4CNkfajqdfjCyZvb88jnF_hYXl61rcUMeoSck4UDWCt-tn9hHLQosYzWFh8GfCYHC99R?gv=true";
-  if (BOOKING_URL) {
-    document.getElementById("booking").outerHTML =
-      '<div class="booking"><iframe src="' + BOOKING_URL + '" title="Book a consultation" loading="lazy"></iframe><p class="note" style="text-align:center">Trouble loading? <a href="https://calendar.app.google/xHGxbzH4m5ELggKU9" target="_blank" rel="noopener">Open the booking page</a> or email <a href="mailto:support@canterbury-research.com">support@canterbury-research.com</a>.</p></div>';
-  }
+  const bkModal = document.getElementById("bk-modal"), bkFrame = document.getElementById("bk-frame");
+  function closeBooking(){ bkModal.classList.remove("open"); bkFrame.innerHTML = ""; }
+  document.getElementById("bk-open").addEventListener("click", () => {
+    bkFrame.innerHTML = '<iframe src="' + BOOKING_URL + '" title="Book a consultation"></iframe>';
+    bkModal.classList.add("open");
+  });
+  document.getElementById("bk-close").addEventListener("click", closeBooking);
+  bkModal.addEventListener("click", e => { if (e.target === bkModal) closeBooking(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeBooking(); });
   document.getElementById("yr").textContent = new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
